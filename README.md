@@ -4,6 +4,12 @@ Painel de portfólio desenvolvido no desafio DIO + Randstad. Permite comparar o 
 
 **[Abrir a planilha no GitHub](./dashboard_vendas.xlsx)**
 
+## Prévia do painel
+
+![Prévia ilustrativa do dashboard de vendas com dados fictícios](./dashboard-vendas-excel-preview.png)
+
+*Prévia ilustrativa baseada na estrutura da planilha, com dados fictícios. Os filtros interativos estão na planilha.*
+
 ## Como visualizar
 
 1. Na página da planilha, baixe o arquivo e abra no Microsoft Excel.
