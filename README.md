@@ -1,21 +1,17 @@
-# 📊 Dashboard de Vendas em Excel
+# Dashboard de Vendas em Excel
 
-Este projeto tem como objetivo transformar uma base de dados bruta de vendas em um dashboard visual no Excel, facilitando a análise de desempenho e a tomada de decisões com base em dados reais.
+Painel de portfólio desenvolvido no desafio DIO + Randstad. Permite comparar o desempenho de vendas por **região, vendedor, categoria e mês**, com filtros, gráficos e indicadores.
 
-## 🧩 Funcionalidades
+**[Abrir a planilha no GitHub](./dashboard_vendas.xlsx)**
 
-- Indicadores principais de performance (KPIs)
-- Gráficos dinâmicos de vendas 
-- Análise detalhada por Região, Vendedor e Categoria e mês
-- Filtros interativos para facilitar a navegação dos dados (filtros por vendedor, região, categoria e mês)
+## Como visualizar
 
-## 📁 Estrutura do Projeto
+1. Na página da planilha, baixe o arquivo e abra no Microsoft Excel.
+2. Na aba **Dashboard**, use os filtros para comparar os resultados.
+3. Consulte a aba **Base de Dados** para ver a estrutura usada no painel.
 
-- `dashboard_vendas.xlsx`: Contém a base de dados (aba "Base de Dados") e o dashboard (aba "Dashboard").
-- `README.md`: Explicações sobre o projeto, instruções de uso e descrição dos dados.
+Se preferir clonar o repositório:
 
-## 📂 Como Usar
-
-1. Faça o download ou clone este repositório:
-   ```bash
-   git clone https://github.com/seu-usuario/dashboard-vendas-excel.git
+```bash
+git clone https://github.com/gildemardiniz/dashboard-vendas-excel.git
+```
